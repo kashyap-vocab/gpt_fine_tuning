@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Outputs and checkpoints
+outputs/
+*.ckpt
+*.pth
+*.pt
+
+# Datasets
+dataset_cleaned/
+dataset_masked/
+dataset(1)/
+night_train.py/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
